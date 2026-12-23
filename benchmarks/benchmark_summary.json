@@ -1,36 +1,36 @@
 {
   "eval_suite": "Skybreak Reasoning & Code Latency Benchmark v3",
-  "last_updated": "2026-12-21T13:36:01Z",
-  "timestamp": "2026-12-21 13:36:01 (UTC+8)",
+  "last_updated": "2026-12-23T10:13:27Z",
+  "timestamp": "2026-12-23 10:13:27 (UTC+8)",
   "metrics": [
     {
       "model": "Claude 3.5 Sonnet",
-      "ttft_ms": 332,
-      "throughput_tps": 79.1,
+      "ttft_ms": 319,
+      "throughput_tps": 79.8,
       "eval_score": 94.2
     },
     {
       "model": "Gemini 2.0 Flash",
-      "ttft_ms": 165,
-      "throughput_tps": 143.0,
+      "ttft_ms": 186,
+      "throughput_tps": 142.5,
       "eval_score": 93.6
     },
     {
       "model": "DeepSeek-V3",
-      "ttft_ms": 277,
-      "throughput_tps": 84.1,
+      "ttft_ms": 278,
+      "throughput_tps": 84.7,
       "eval_score": 92.8
     },
     {
       "model": "GPT-4o (Omni)",
-      "ttft_ms": 294,
-      "throughput_tps": 90.4,
+      "ttft_ms": 295,
+      "throughput_tps": 92.6,
       "eval_score": 93.1
     },
     {
       "model": "Llama 3.3 70B",
-      "ttft_ms": 350,
-      "throughput_tps": 64.6,
+      "ttft_ms": 326,
+      "throughput_tps": 65.1,
       "eval_score": 90.7
     }
   ]
